@@ -1,0 +1,8 @@
+{
+  "name": "Quran Player",
+  "description": "A lightweight Quran recitation player with full-Surah streaming, Surah repetition, and custom A/B timestamp looping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
